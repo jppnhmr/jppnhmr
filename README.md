@@ -8,7 +8,7 @@ Data Analyst / Software Developer.
 
 ### Daily Quote
 
-> "The key to success is to focus our conscious mind on things we desire not things we fear."	
+> "It's not what we do once in a while that shapes our lives, but what we do consistently."	
 >
-> — *Brian Tracy*
+> — *Tony Robbins*
 
