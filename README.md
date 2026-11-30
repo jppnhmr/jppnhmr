@@ -8,7 +8,7 @@ Data Analyst / Software Developer.
 
 ### Daily Quote
 
-> "It's not what we do once in a while that shapes our lives, but what we do consistently."	
+> "People with clear, written goals, accomplish far more in a shorter period of time than people without them could ever imagine."	
 >
-> — *Tony Robbins*
+> — *Brian Tracy*
 
