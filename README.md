@@ -8,7 +8,7 @@ Data Analyst / Software Developer.
 
 ### Daily Quote
 
-> "People with clear, written goals, accomplish far more in a shorter period of time than people without them could ever imagine."	
+> "Enthusiasm makes up for a host of deficiencies."	
 >
-> — *Brian Tracy*
+> — *Barack Obama*
 
