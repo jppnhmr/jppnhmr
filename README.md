@@ -8,7 +8,7 @@ Data Analyst / Software Developer.
 
 ### Daily Quote
 
-> "Enthusiasm makes up for a host of deficiencies."	
+> "We will act consistently with our view of who we truly are, whether that view is accurate or not."	
 >
-> — *Barack Obama*
+> — *Tony Robbins*
 
