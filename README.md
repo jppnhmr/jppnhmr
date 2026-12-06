@@ -8,7 +8,7 @@ Data Analyst / Software Developer.
 
 ### Daily Quote
 
-> "Every day passes whether you participate or not."	
+> "Do the difficult things while they are easy and do the great things while they are small."	
 >
-> — *Ming-Dao Deng*
+> — *Lao Tzu*
 
