@@ -8,7 +8,7 @@ Data Analyst / Software Developer.
 
 ### Daily Quote
 
-> "Do the difficult things while they are easy and do the great things while they are small."	
+> "The hard path is often the right one. The river teaches more than the shore."	
 >
-> — *Lao Tzu*
+> — *Maxime Lagace*
 
