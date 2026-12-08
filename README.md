@@ -8,7 +8,7 @@ Data Analyst / Software Developer.
 
 ### Daily Quote
 
-> "The hard path is often the right one. The river teaches more than the shore."	
+> "Only the educated are free."	
 >
-> — *Maxime Lagace*
+> — *Epictetus*
 
