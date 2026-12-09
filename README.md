@@ -8,7 +8,7 @@ Data Analyst / Software Developer.
 
 ### Daily Quote
 
-> "Only the educated are free."	
+> "it's important to make sure that we're talking with each other in a way that heals, not in a way that wounds."	
 >
-> — *Epictetus*
+> — *Barack Obama*
 
