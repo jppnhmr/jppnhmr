@@ -4,11 +4,11 @@ Data Analyst / Software Developer.
 
 
 ### What I'm working on
-[hyprland-config](https://github.com/jppnhmr/hyprland-config)
+None
 
 ### Daily Quote
 
-> "it's important to make sure that we're talking with each other in a way that heals, not in a way that wounds."	
+> "Take the high road; it's far less crowded."	
 >
-> — *Barack Obama*
+> — *Warren Buffett*
 
