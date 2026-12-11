@@ -8,7 +8,7 @@ None
 
 ### Daily Quote
 
-> "Take the high road; it's far less crowded."	
+> "Invisible things are the only realities."	
 >
-> — *Warren Buffett*
+> — *Edgar Allan Poe*
 
