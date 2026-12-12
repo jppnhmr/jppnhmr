@@ -8,7 +8,7 @@ None
 
 ### Daily Quote
 
-> "Invisible things are the only realities."	
+> "A life spent making mistakes is not only more honorable but more useful than a life spent doing nothing."	
 >
-> — *Edgar Allan Poe*
+> — *George Bernard Shaw*
 
