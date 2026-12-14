@@ -8,7 +8,7 @@ None
 
 ### Daily Quote
 
-> "Don't let making a living prevent you from making a life."	
+> "If you can't imagine it, you can't have it."	
 >
-> — *John Wooden*
+> — *Toni Morrison*
 
