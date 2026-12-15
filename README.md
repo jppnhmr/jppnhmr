@@ -8,7 +8,7 @@ None
 
 ### Daily Quote
 
-> "If you can't imagine it, you can't have it."	
+> "You have the ability, now apply yourself."	
 >
-> — *Toni Morrison*
+> — *Benjamin Mays*
 
