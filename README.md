@@ -8,7 +8,7 @@ None
 
 ### Daily Quote
 
-> "You have the ability, now apply yourself."	
+> "A journey of a thousand miles begins with a single step."	
 >
-> — *Benjamin Mays*
+> — *Lao Tzu*
 
