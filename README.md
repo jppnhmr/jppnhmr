@@ -8,7 +8,7 @@ None
 
 ### Daily Quote
 
-> "A journey of a thousand miles begins with a single step."	
+> "A simple rule in dealing with those who are hard to get along with is to remember that this person is striving to assert his superiority; and you must deal with him from that point of view."	
 >
-> — *Lao Tzu*
+> — *Alfred Adler*
 
