@@ -8,7 +8,7 @@ None
 
 ### Daily Quote
 
-> "Nature is pleased with simplicity. And nature is no dummy."	
+> "I defeat my enemies when I make them my friends."	
 >
-> — *Isaac Newton*
+> — *Dalai Lama*
 
