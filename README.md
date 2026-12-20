@@ -8,7 +8,7 @@ None
 
 ### Daily Quote
 
-> "I defeat my enemies when I make them my friends."	
+> "If you are unable to find the truth right where you are, where else do you expect to find it?"	
 >
-> — *Dalai Lama*
+> — *Dogen*
 
