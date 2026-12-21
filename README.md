@@ -8,7 +8,7 @@ None
 
 ### Daily Quote
 
-> "If you are unable to find the truth right where you are, where else do you expect to find it?"	
+> "Talk does not cook rice."	
 >
-> — *Dogen*
+> — *Chinese Proverb*
 
