@@ -8,7 +8,7 @@ None
 
 ### Daily Quote
 
-> "Talk does not cook rice."	
+> "It's better to dance than to march through life."	
 >
-> — *Chinese Proverb*
+> — *Yoko Ono*
 
