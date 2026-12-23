@@ -8,7 +8,7 @@ None
 
 ### Daily Quote
 
-> "It's better to dance than to march through life."	
+> "Even if our home burns down we can rebuild it. But the things that we got for nothing, we can never replace."	
 >
-> — *Yoko Ono*
+> — *Earl Nightingale*
 
