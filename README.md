@@ -8,7 +8,7 @@ None
 
 ### Daily Quote
 
-> "Even if our home burns down we can rebuild it. But the things that we got for nothing, we can never replace."	
+> "Unless you change how you are, you will always have what you got."	
 >
-> — *Earl Nightingale*
+> — *Jim Rohn*
 
