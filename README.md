@@ -8,7 +8,7 @@ None
 
 ### Daily Quote
 
-> "Unless you change how you are, you will always have what you got."	
+> "We must accept finite disappointment, but never lose infinite hope."	
 >
-> — *Jim Rohn*
+> — *Martin Luther King, Jr.*
 
