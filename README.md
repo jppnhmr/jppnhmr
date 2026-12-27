@@ -8,7 +8,7 @@ None
 
 ### Daily Quote
 
-> "We must accept finite disappointment, but never lose infinite hope."	
+> "Words are the clothing of our thoughts."	
 >
-> — *Martin Luther King, Jr.*
+> — *Jonathan Swift*
 
