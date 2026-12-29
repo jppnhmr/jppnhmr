@@ -8,7 +8,7 @@ None
 
 ### Daily Quote
 
-> "Words are the clothing of our thoughts."	
+> "Your spirit is the true shield."	
 >
-> — *Jonathan Swift*
+> — *Morihei Ueshiba*
 
