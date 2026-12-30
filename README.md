@@ -8,7 +8,7 @@ None
 
 ### Daily Quote
 
-> "Your spirit is the true shield."	
+> "Happiness is the absence of the striving for happiness."	
 >
-> — *Morihei Ueshiba*
+> — *Zhuangzi*
 
