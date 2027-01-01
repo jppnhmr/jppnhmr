@@ -8,7 +8,7 @@ None
 
 ### Daily Quote
 
-> "If you want to change how you see your problems, you have to change what you value and/or how you measure failure/success."	
+> "Success is the child of drudgery and perseverance. It cannot be coaxed or bribed; pay the price and it is yours."	
 >
-> — *Mark Manson*
+> — *Orison Swett Marden*
 
