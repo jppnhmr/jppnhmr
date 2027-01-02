@@ -8,7 +8,7 @@ None
 
 ### Daily Quote
 
-> "Success is the child of drudgery and perseverance. It cannot be coaxed or bribed; pay the price and it is yours."	
+> "One machine can do the work of fifty ordinary men. No machine can do the work of one extraordinary man."	
 >
-> — *Orison Swett Marden*
+> — *Elbert Hubbard*
 
